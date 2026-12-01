@@ -1,3 +1,15 @@
+# Revision follow-up release — 2 December 2026
+
+[Download ACIT_2026_Followup.tar.xz](ACIT_2026_Followup.tar.xz?raw=true) (2.67 MiB). See [FOLLOWUP_README.md](FOLLOWUP_README.md) for the complete inventory, preparation and training commands, and statistical limitations.
+
+This follow-up adds unfiltered official-source experiments with an internal validation holdout, AraBERT core-condition seed extensions, exact memberships and accepted pairs, per-epoch replacement-negative mappings, training sources/run records, and the 104-model saved-output statistical analysis. It complements the original archive below. Obtain corpus text from the original dataset sources; text and model weights are not redistributed. No new GPU training or bitwise GPU reproduction is claimed during packaging.
+
+Extract the follow-up archive and run `python verify_release.py` from `ACIT_2026_Followup`. For CPU analysis, install NumPy, pandas and scikit-learn and run `python analysis_nov30/analyze_revision.py --root . --resamples 20000`. Check [ARCHIVE_SHA256SUMS.txt](ARCHIVE_SHA256SUMS.txt) for both archive hashes.
+
+The historical package description below applies to the original filtered release, not the new follow-up. In particular, its three-seed AraBERT and conditional-bootstrap statements describe that older archive. The follow-up adds two seeds for three core AraBERT conditions and paired seed/group intervals for ten retrospective contrasts; other AraBERT conditions remain three-seed. Historical environment gaps and exploratory limitations remain explicitly documented.
+
+---
+
 # Download the reproducibility package
 
 [Download ACIT_2026_Reproducibility.tar.xz](ACIT_2026_Reproducibility.tar.xz?raw=true) (4.36 MiB).
